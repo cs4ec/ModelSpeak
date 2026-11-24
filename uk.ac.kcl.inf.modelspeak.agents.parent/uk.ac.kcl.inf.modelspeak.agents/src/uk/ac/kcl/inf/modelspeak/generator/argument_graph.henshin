@@ -722,37 +722,6 @@
     <parameterMappings xmi:id="_1hl6Qs6uEe-8lOR5maeFRg" source="_vmhC8c6uEe-8lOR5maeFRg" target="_Axxx4c6rEe-8lOR5maeFRg"/>
     <parameterMappings xmi:id="_1hl6Q86uEe-8lOR5maeFRg" source="_Axxx4c6rEe-8lOR5maeFRg" target="_vmhC8c6uEe-8lOR5maeFRg"/>
   </units>
-  <units xsi:type="henshin:Rule" xmi:id="_j-t5wM05EfGra_B08-H0XA" name="proposeAssumption">
-    <parameters xmi:id="_assumptionNameParam" name="assumptionName" kind="IN">
-      <type xsi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EString"/>
-    </parameters>
-    <parameters xmi:id="_assumptionTextParam" name="assumptionText" kind="IN">
-      <type xsi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EString"/>
-    </parameters>
-    <lhs xmi:id="_j-zZUM05EfGra_B08-H0XA" name="Lhs">
-      <nodes xmi:id="_ncAgAM05EfGra_B08-H0XA">
-        <type href="http://www.example.org/arguments#//ArgumentGraph"/>
-      </nodes>
-    </lhs>
-    <rhs xmi:id="_j-zZUc05EfGra_B08-H0XA" name="Rhs">
-      <nodes xmi:id="_ncBHEM05EfGra_B08-H0XA" outgoing="_proposeAssumptionEdge">
-        <type href="http://www.example.org/arguments#//ArgumentGraph"/>
-      </nodes>
-      <nodes xmi:id="_dwyJIM0_EfGra_B08-H0XA" incoming="_proposeAssumptionEdge">
-        <type href="http://www.example.org/arguments#//ModelAssumption"/>
-        <attributes xmi:id="_assumptionNameAttribute" value="assumptionName">
-          <type href="http://www.example.org/arguments#//ModelAssumption/assumption"/>
-        </attributes>
-        <attributes xmi:id="_assumptionTextAttribute" value="assumptionText">
-          <type href="http://www.example.org/arguments#//ModelAssumption/assumptionText"/>
-        </attributes>
-      </nodes>
-      <edges xmi:id="_proposeAssumptionEdge" source="_ncBHEM05EfGra_B08-H0XA" target="_dwyJIM0_EfGra_B08-H0XA">
-        <type href="http://www.example.org/arguments#//ArgumentGraph/argumentElements"/>
-      </edges>
-    </rhs>
-    <mappings xmi:id="_ncBHEc05EfGra_B08-H0XA" origin="_ncAgAM05EfGra_B08-H0XA" image="_ncBHEM05EfGra_B08-H0XA"/>
-  </units>
   <units xsi:type="henshin:Rule" xmi:id="_KJ100NatEfGiUtIk-1_d-A" name="ProposeExperiment">
     <parameters xmi:id="_Nu4o4NatEfGiUtIk-1_d-A" name="modelName" description="">
       <type xsi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EString"/>
@@ -772,6 +741,9 @@
       </nodes>
       <nodes xmi:id="_3AzdcNdnEfGje_QZ46xXpQ">
         <type href="http://www.example.org/arguments#//ModelMatchesDataOverTime"/>
+        <attributes xmi:id="_ywGJ0OJ2EfGbXMZHQc-cLQ" value="mechanism">
+          <type href="http://www.example.org/arguments#//ModelMatchesDataOverTime/mechanism"/>
+        </attributes>
       </nodes>
     </lhs>
     <rhs xmi:id="_KKTH0datEfGiUtIk-1_d-A" name="Rhs">
@@ -780,6 +752,9 @@
       </nodes>
       <nodes xmi:id="_3A0rkNdnEfGje_QZ46xXpQ">
         <type href="http://www.example.org/arguments#//ModelMatchesDataOverTime"/>
+        <attributes xmi:id="_ywGw4OJ2EfGbXMZHQc-cLQ" value="mechanism">
+          <type href="http://www.example.org/arguments#//ModelMatchesDataOverTime/mechanism"/>
+        </attributes>
       </nodes>
     </rhs>
     <mappings xmi:id="_lUDH0ddnEfGje_QZ46xXpQ" origin="_lUBSoNdnEfGje_QZ46xXpQ" image="_lUDH0NdnEfGje_QZ46xXpQ"/>
@@ -802,15 +777,9 @@
           <type href="http://www.example.org/arguments#//ModelMatchesDataOverTime/model"/>
         </attributes>
       </nodes>
-      <nodes xmi:id="_1bS7YNdrEfGje_QZ46xXpQ" outgoing="_uMTTMNdtEfGje_QZ46xXpQ _umeGsNdtEfGje_QZ46xXpQ">
+      <nodes xmi:id="_1bS7YNdrEfGje_QZ46xXpQ" outgoing="_umeGsNdtEfGje_QZ46xXpQ">
         <type href="http://www.example.org/arguments#//ArgumentGraph"/>
       </nodes>
-      <nodes xmi:id="_sSU50NdtEfGje_QZ46xXpQ" incoming="_uMTTMNdtEfGje_QZ46xXpQ">
-        <type href="http://www.example.org/arguments#//SimulationMechanismWarrant"/>
-      </nodes>
-      <edges xmi:id="_uMTTMNdtEfGje_QZ46xXpQ" source="_1bS7YNdrEfGje_QZ46xXpQ" target="_sSU50NdtEfGje_QZ46xXpQ">
-        <type href="http://www.example.org/arguments#//ArgumentGraph/argumentElements"/>
-      </edges>
       <edges xmi:id="_umeGsNdtEfGje_QZ46xXpQ" source="_1bS7YNdrEfGje_QZ46xXpQ" target="_02C5QNdrEfGje_QZ46xXpQ">
         <type href="http://www.example.org/arguments#//ArgumentGraph/argumentElements"/>
       </edges>
@@ -822,10 +791,10 @@
           <type href="http://www.example.org/arguments#//ModelMatchesDataOverTime/model"/>
         </attributes>
       </nodes>
-      <nodes xmi:id="_1bTicNdrEfGje_QZ46xXpQ" outgoing="_uMTTMddtEfGje_QZ46xXpQ _umeGsddtEfGje_QZ46xXpQ _uy6AMNdtEfGje_QZ46xXpQ _ubQVMNdtEfGje_QZ46xXpQ">
+      <nodes xmi:id="_1bTicNdrEfGje_QZ46xXpQ" outgoing="_umeGsddtEfGje_QZ46xXpQ _uy6AMNdtEfGje_QZ46xXpQ _ubQVMNdtEfGje_QZ46xXpQ _8ilEcOJeEfGt5ceupa4thQ">
         <type href="http://www.example.org/arguments#//ArgumentGraph"/>
       </nodes>
-      <nodes xmi:id="_5AF30NdrEfGje_QZ46xXpQ" incoming="_uy6AMNdtEfGje_QZ46xXpQ" outgoing="_CcxNoNdsEfGje_QZ46xXpQ _DIGpoNdsEfGje_QZ46xXpQ _tk7xMNdtEfGje_QZ46xXpQ">
+      <nodes xmi:id="_5AF30NdrEfGje_QZ46xXpQ" incoming="_uy6AMNdtEfGje_QZ46xXpQ" outgoing="_CcxNoNdsEfGje_QZ46xXpQ _DIGpoNdsEfGje_QZ46xXpQ _8I6nQOJeEfGt5ceupa4thQ">
         <type href="http://www.example.org/arguments#//Support"/>
       </nodes>
       <nodes xmi:id="_8o7mwNdrEfGje_QZ46xXpQ" incoming="_ubQVMNdtEfGje_QZ46xXpQ _DIGpoNdsEfGje_QZ46xXpQ">
@@ -837,20 +806,14 @@
           <type href="http://www.example.org/arguments#//ModelAssumption/assumptionText"/>
         </attributes>
       </nodes>
-      <nodes xmi:id="_sSU50ddtEfGje_QZ46xXpQ" incoming="_tk7xMNdtEfGje_QZ46xXpQ _uMTTMddtEfGje_QZ46xXpQ">
-        <type href="http://www.example.org/arguments#//SimulationMechanismWarrant"/>
+      <nodes xmi:id="_61ROEOJeEfGt5ceupa4thQ" incoming="_8I6nQOJeEfGt5ceupa4thQ _8ilEcOJeEfGt5ceupa4thQ">
+        <type href="http://www.example.org/arguments#//AssumptionWarrant"/>
       </nodes>
       <edges xmi:id="_CcxNoNdsEfGje_QZ46xXpQ" source="_5AF30NdrEfGje_QZ46xXpQ" target="_02C5QddrEfGje_QZ46xXpQ">
         <type href="http://www.example.org/arguments#//ArgumentElementRelation/claim"/>
       </edges>
       <edges xmi:id="_DIGpoNdsEfGje_QZ46xXpQ" source="_5AF30NdrEfGje_QZ46xXpQ" target="_8o7mwNdrEfGje_QZ46xXpQ">
         <type href="http://www.example.org/arguments#//ArgumentElementRelation/evidence"/>
-      </edges>
-      <edges xmi:id="_tk7xMNdtEfGje_QZ46xXpQ" source="_5AF30NdrEfGje_QZ46xXpQ" target="_sSU50ddtEfGje_QZ46xXpQ">
-        <type href="http://www.example.org/arguments#//ArgumentElementRelation/warrant"/>
-      </edges>
-      <edges xmi:id="_uMTTMddtEfGje_QZ46xXpQ" source="_1bTicNdrEfGje_QZ46xXpQ" target="_sSU50ddtEfGje_QZ46xXpQ">
-        <type href="http://www.example.org/arguments#//ArgumentGraph/argumentElements"/>
       </edges>
       <edges xmi:id="_umeGsddtEfGje_QZ46xXpQ" source="_1bTicNdrEfGje_QZ46xXpQ" target="_02C5QddrEfGje_QZ46xXpQ">
         <type href="http://www.example.org/arguments#//ArgumentGraph/argumentElements"/>
@@ -861,9 +824,14 @@
       <edges xmi:id="_ubQVMNdtEfGje_QZ46xXpQ" source="_1bTicNdrEfGje_QZ46xXpQ" target="_8o7mwNdrEfGje_QZ46xXpQ">
         <type href="http://www.example.org/arguments#//ArgumentGraph/argumentElements"/>
       </edges>
+      <edges xmi:id="_8I6nQOJeEfGt5ceupa4thQ" source="_5AF30NdrEfGje_QZ46xXpQ" target="_61ROEOJeEfGt5ceupa4thQ">
+        <type href="http://www.example.org/arguments#//ArgumentElementRelation/warrant"/>
+      </edges>
+      <edges xmi:id="_8ilEcOJeEfGt5ceupa4thQ" source="_1bTicNdrEfGje_QZ46xXpQ" target="_61ROEOJeEfGt5ceupa4thQ">
+        <type href="http://www.example.org/arguments#//ArgumentGraph/argumentElements"/>
+      </edges>
     </rhs>
     <mappings xmi:id="_02C5QtdrEfGje_QZ46xXpQ" origin="_02C5QNdrEfGje_QZ46xXpQ" image="_02C5QddrEfGje_QZ46xXpQ"/>
     <mappings xmi:id="_1bTicddrEfGje_QZ46xXpQ" origin="_1bS7YNdrEfGje_QZ46xXpQ" image="_1bTicNdrEfGje_QZ46xXpQ"/>
-    <mappings xmi:id="_sSU50tdtEfGje_QZ46xXpQ" origin="_sSU50NdtEfGje_QZ46xXpQ" image="_sSU50ddtEfGje_QZ46xXpQ"/>
   </units>
 </henshin:Module>

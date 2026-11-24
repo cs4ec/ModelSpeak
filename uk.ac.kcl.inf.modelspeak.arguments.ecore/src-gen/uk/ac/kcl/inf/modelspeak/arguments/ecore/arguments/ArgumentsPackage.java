@@ -846,6 +846,43 @@ public interface ArgumentsPackage extends EPackage {
 	int MODEL_ASSUMPTION_OPERATION_COUNT = ARGUMENT_ELEMENT_OPERATION_COUNT + 0;
 
 	/**
+	 * The meta object id for the '{@link uk.ac.kcl.inf.modelspeak.arguments.ecore.arguments.impl.AssumptionWarrantImpl <em>Assumption Warrant</em>}' class.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @see uk.ac.kcl.inf.modelspeak.arguments.ecore.arguments.impl.AssumptionWarrantImpl
+	 * @see uk.ac.kcl.inf.modelspeak.arguments.ecore.arguments.impl.ArgumentsPackageImpl#getAssumptionWarrant()
+	 * @generated
+	 */
+	int ASSUMPTION_WARRANT = 15;
+
+	/**
+	 * The feature id for the '<em><b>Id</b></em>' attribute.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 * @ordered
+	 */
+	int ASSUMPTION_WARRANT__ID = ARGUMENT_ELEMENT__ID;
+
+	/**
+	 * The number of structural features of the '<em>Assumption Warrant</em>' class.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 * @ordered
+	 */
+	int ASSUMPTION_WARRANT_FEATURE_COUNT = ARGUMENT_ELEMENT_FEATURE_COUNT + 0;
+
+	/**
+	 * The number of operations of the '<em>Assumption Warrant</em>' class.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 * @ordered
+	 */
+	int ASSUMPTION_WARRANT_OPERATION_COUNT = ARGUMENT_ELEMENT_OPERATION_COUNT + 0;
+
+	/**
 	 * Returns the meta object for class '{@link uk.ac.kcl.inf.modelspeak.arguments.ecore.arguments.ArgumentElement <em>Argument Element</em>}'.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
@@ -1249,6 +1286,16 @@ public interface ArgumentsPackage extends EPackage {
 	EAttribute getModelAssumption_AssumptionText();
 
 	/**
+	 * Returns the meta object for class '{@link uk.ac.kcl.inf.modelspeak.arguments.ecore.arguments.AssumptionWarrant <em>Assumption Warrant</em>}'.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @return the meta object for class '<em>Assumption Warrant</em>'.
+	 * @see uk.ac.kcl.inf.modelspeak.arguments.ecore.arguments.AssumptionWarrant
+	 * @generated
+	 */
+	EClass getAssumptionWarrant();
+
+	/**
 	 * Returns the factory that creates the instances of the model.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
@@ -1609,6 +1656,16 @@ public interface ArgumentsPackage extends EPackage {
 		 * @generated
 		 */
 		EAttribute MODEL_ASSUMPTION__ASSUMPTION_TEXT = eINSTANCE.getModelAssumption_AssumptionText();
+
+		/**
+		 * The meta object literal for the '{@link uk.ac.kcl.inf.modelspeak.arguments.ecore.arguments.impl.AssumptionWarrantImpl <em>Assumption Warrant</em>}' class.
+		 * <!-- begin-user-doc -->
+		 * <!-- end-user-doc -->
+		 * @see uk.ac.kcl.inf.modelspeak.arguments.ecore.arguments.impl.AssumptionWarrantImpl
+		 * @see uk.ac.kcl.inf.modelspeak.arguments.ecore.arguments.impl.ArgumentsPackageImpl#getAssumptionWarrant()
+		 * @generated
+		 */
+		EClass ASSUMPTION_WARRANT = eINSTANCE.getAssumptionWarrant();
 
 	}
 

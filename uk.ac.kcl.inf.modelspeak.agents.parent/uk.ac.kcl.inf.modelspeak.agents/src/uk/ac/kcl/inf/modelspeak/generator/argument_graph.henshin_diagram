@@ -444,36 +444,9 @@
     <element xmi:type="henshin:PriorityUnit" href="argument_graph.henshin#_tQx6oM6uEe-8lOR5maeFRg"/>
     <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Q9oWd9alEfGiUtIk-1_d-A" x="7966"/>
   </children>
-  <children xmi:type="notation:Shape" xmi:id="_Q9rZwNalEfGiUtIk-1_d-A" type="2001" fontName="Ubuntu" italic="true" lineColor="0">
-    <children xmi:type="notation:DecorationNode" xmi:id="_Q9rZwtalEfGiUtIk-1_d-A" type="5001"/>
-    <children xmi:type="notation:DecorationNode" xmi:id="_Q9rZw9alEfGiUtIk-1_d-A" type="7001">
-      <children xmi:type="notation:Shape" xmi:id="_RBx2oNalEfGiUtIk-1_d-A" type="3001" fontName="Ubuntu">
-        <children xmi:type="notation:DecorationNode" xmi:id="_RBydsdalEfGiUtIk-1_d-A" type="5002"/>
-        <children xmi:type="notation:DecorationNode" xmi:id="_RBydstalEfGiUtIk-1_d-A" type="5003"/>
-        <children xmi:type="notation:DecorationNode" xmi:id="_RByds9alEfGiUtIk-1_d-A" type="7002">
-          <styles xmi:type="notation:SortingStyle" xmi:id="_RBydtNalEfGiUtIk-1_d-A"/>
-          <styles xmi:type="notation:FilteringStyle" xmi:id="_RBydtdalEfGiUtIk-1_d-A"/>
-        </children>
-        <element xmi:type="henshin:Node" href="argument_graph.henshin#_ncAgAM05EfGra_B08-H0XA"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_RBydsNalEfGiUtIk-1_d-A"/>
-      </children>
-      <children xmi:type="notation:Shape" xmi:id="_RBydttalEfGiUtIk-1_d-A" type="3001" fontName="Ubuntu">
-        <children xmi:type="notation:DecorationNode" xmi:id="_RByduNalEfGiUtIk-1_d-A" type="5002"/>
-        <children xmi:type="notation:DecorationNode" xmi:id="_RBydudalEfGiUtIk-1_d-A" type="5003"/>
-        <children xmi:type="notation:DecorationNode" xmi:id="_RBydutalEfGiUtIk-1_d-A" type="7002">
-          <styles xmi:type="notation:SortingStyle" xmi:id="_RBydu9alEfGiUtIk-1_d-A"/>
-          <styles xmi:type="notation:FilteringStyle" xmi:id="_RBydvNalEfGiUtIk-1_d-A"/>
-        </children>
-        <element xmi:type="henshin:Node" href="argument_graph.henshin#_dwyJIM0_EfGra_B08-H0XA"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_RBydt9alEfGiUtIk-1_d-A" x="156"/>
-      </children>
-    </children>
-    <element xmi:type="henshin:Rule" href="argument_graph.henshin#_j-t5wM05EfGra_B08-H0XA"/>
-    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Q9rZwdalEfGiUtIk-1_d-A" x="8426"/>
-  </children>
   <children xmi:type="notation:Shape" xmi:id="_OlHRwNdnEfGje_QZ46xXpQ" type="2001" fontName="Ubuntu" italic="true" lineColor="0">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_lUDu4NdnEfGje_QZ46xXpQ" source="defaultAction">
-      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_lUEV8NdnEfGje_QZ46xXpQ" key="value" value="preserve"/>
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_lUEV8NdnEfGje_QZ46xXpQ" key="value" value="create"/>
     </eAnnotations>
     <children xmi:type="notation:DecorationNode" xmi:id="_OlH40NdnEfGje_QZ46xXpQ" type="5001"/>
     <children xmi:type="notation:DecorationNode" xmi:id="_OlH40ddnEfGje_QZ46xXpQ" type="7001">
@@ -491,6 +464,10 @@
         <children xmi:type="notation:DecorationNode" xmi:id="_3A3u4NdnEfGje_QZ46xXpQ" type="5002"/>
         <children xmi:type="notation:DecorationNode" xmi:id="_3A3u4ddnEfGje_QZ46xXpQ" type="5003"/>
         <children xmi:type="notation:DecorationNode" xmi:id="_3A3u4tdnEfGje_QZ46xXpQ" type="7002">
+          <children xmi:type="notation:Node" xmi:id="_ywJNIOJ2EfGbXMZHQc-cLQ" type="3002">
+            <element xmi:type="henshin:Attribute" href="argument_graph.henshin#_ywGJ0OJ2EfGbXMZHQc-cLQ"/>
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_ywJNIeJ2EfGbXMZHQc-cLQ"/>
+          </children>
           <styles xmi:type="notation:SortingStyle" xmi:id="_3A3u49dnEfGje_QZ46xXpQ"/>
           <styles xmi:type="notation:FilteringStyle" xmi:id="_3A3u5NdnEfGje_QZ46xXpQ"/>
         </children>
@@ -503,7 +480,7 @@
   </children>
   <children xmi:type="notation:Shape" xmi:id="_uYjRYNdrEfGje_QZ46xXpQ" type="2001" fontName="Ubuntu" italic="true" lineColor="0">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_02C5Q9drEfGje_QZ46xXpQ" source="defaultAction">
-      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_02DgUNdrEfGje_QZ46xXpQ" key="value" value="preserve"/>
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_02DgUNdrEfGje_QZ46xXpQ" key="value" value="create"/>
     </eAnnotations>
     <children xmi:type="notation:DecorationNode" xmi:id="_uYjRYtdrEfGje_QZ46xXpQ" type="5001"/>
     <children xmi:type="notation:DecorationNode" xmi:id="_uYjRY9drEfGje_QZ46xXpQ" type="7001">
@@ -559,15 +536,15 @@
         <element xmi:type="henshin:Node" href="argument_graph.henshin#_8o7mwNdrEfGje_QZ46xXpQ"/>
         <layoutConstraint xmi:type="notation:Bounds" xmi:id="_8o8N0ddrEfGje_QZ46xXpQ" x="530" y="51"/>
       </children>
-      <children xmi:type="notation:Shape" xmi:id="_sSWH8NdtEfGje_QZ46xXpQ" type="3001" fontName="Ubuntu">
-        <children xmi:type="notation:DecorationNode" xmi:id="_sSWvANdtEfGje_QZ46xXpQ" type="5002"/>
-        <children xmi:type="notation:DecorationNode" xmi:id="_sSWvAddtEfGje_QZ46xXpQ" type="5003"/>
-        <children xmi:type="notation:DecorationNode" xmi:id="_sSXWENdtEfGje_QZ46xXpQ" type="7002">
-          <styles xmi:type="notation:SortingStyle" xmi:id="_sSXWEddtEfGje_QZ46xXpQ"/>
-          <styles xmi:type="notation:FilteringStyle" xmi:id="_sSXWEtdtEfGje_QZ46xXpQ"/>
+      <children xmi:type="notation:Shape" xmi:id="_61epcOJeEfGt5ceupa4thQ" type="3001" fontName="Ubuntu">
+        <children xmi:type="notation:DecorationNode" xmi:id="_61f3kOJeEfGt5ceupa4thQ" type="5002"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_61f3keJeEfGt5ceupa4thQ" type="5003"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_61f3kuJeEfGt5ceupa4thQ" type="7002">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_61f3k-JeEfGt5ceupa4thQ"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_61f3lOJeEfGt5ceupa4thQ"/>
         </children>
-        <element xmi:type="henshin:Node" href="argument_graph.henshin#_sSU50NdtEfGje_QZ46xXpQ"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_sSWH8ddtEfGje_QZ46xXpQ" x="131" y="139"/>
+        <element xmi:type="henshin:Node" href="argument_graph.henshin#_61ROEOJeEfGt5ceupa4thQ"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_61epceJeEfGt5ceupa4thQ" x="218" y="205"/>
       </children>
     </children>
     <element xmi:type="henshin:Rule" href="argument_graph.henshin#_uYiDQNdrEfGje_QZ46xXpQ"/>
@@ -1101,17 +1078,6 @@
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_RBwBcNalEfGiUtIk-1_d-A" id="(0.5,1.0)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_RBwogNalEfGiUtIk-1_d-A" id="(0.4979919678714859,0.0)"/>
   </edges>
-  <edges xmi:type="notation:Connector" xmi:id="_RB8OsNalEfGiUtIk-1_d-A" type="4001" source="_RBx2oNalEfGiUtIk-1_d-A" target="_RBydttalEfGiUtIk-1_d-A">
-    <children xmi:type="notation:DecorationNode" xmi:id="_RB8Os9alEfGiUtIk-1_d-A" type="6001">
-      <layoutConstraint xmi:type="notation:Location" xmi:id="_RB8OtNalEfGiUtIk-1_d-A" y="40"/>
-    </children>
-    <children xmi:type="notation:DecorationNode" xmi:id="_RB8OtdalEfGiUtIk-1_d-A" type="6002">
-      <layoutConstraint xmi:type="notation:Location" xmi:id="_RB81wNalEfGiUtIk-1_d-A" y="60"/>
-    </children>
-    <styles xmi:type="notation:FontStyle" xmi:id="_RB8OsdalEfGiUtIk-1_d-A" fontName="Ubuntu"/>
-    <element xmi:type="henshin:Edge" href="argument_graph.henshin#_proposeAssumptionEdge"/>
-    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_RB8OstalEfGiUtIk-1_d-A" points="[48, 15, -18, -6]$[-34, -11, -100, -32]"/>
-  </edges>
   <edges xmi:type="notation:Connector" xmi:id="_oTH2MNalEfGiUtIk-1_d-A" type="4001" source="_RAAVB9alEfGiUtIk-1_d-A" target="_RABjJdalEfGiUtIk-1_d-A">
     <children xmi:type="notation:DecorationNode" xmi:id="_oTIdQNalEfGiUtIk-1_d-A" type="6001">
       <layoutConstraint xmi:type="notation:Location" xmi:id="_oTIdQdalEfGiUtIk-1_d-A" y="40"/>
@@ -1149,30 +1115,6 @@
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_DIJF4NdsEfGje_QZ46xXpQ" id="(0.7692307692307693,0.4523809523809524)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_DIJF4ddsEfGje_QZ46xXpQ" id="(0.0,0.0)"/>
   </edges>
-  <edges xmi:type="notation:Connector" xmi:id="_tk8_UNdtEfGje_QZ46xXpQ" type="4001" source="_5AHF8NdrEfGje_QZ46xXpQ" target="_sSWH8NdtEfGje_QZ46xXpQ">
-    <children xmi:type="notation:DecorationNode" xmi:id="_tk8_U9dtEfGje_QZ46xXpQ" type="6001">
-      <layoutConstraint xmi:type="notation:Location" xmi:id="_tk8_VNdtEfGje_QZ46xXpQ" y="40"/>
-    </children>
-    <children xmi:type="notation:DecorationNode" xmi:id="_tk8_VddtEfGje_QZ46xXpQ" type="6002">
-      <layoutConstraint xmi:type="notation:Location" xmi:id="_tk8_VtdtEfGje_QZ46xXpQ" y="60"/>
-    </children>
-    <styles xmi:type="notation:FontStyle" xmi:id="_tk8_UddtEfGje_QZ46xXpQ" fontName="Ubuntu"/>
-    <element xmi:type="henshin:Edge" href="argument_graph.henshin#_tk7xMNdtEfGje_QZ46xXpQ"/>
-    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_tk8_UtdtEfGje_QZ46xXpQ" points="[-26, -8, -129, -6]$[103, -2, 0, 0]"/>
-    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_tk-0gNdtEfGje_QZ46xXpQ" id="(0.0,0.0)"/>
-  </edges>
-  <edges xmi:type="notation:Connector" xmi:id="_uMT6QNdtEfGje_QZ46xXpQ" type="4001" source="_1bUwkNdrEfGje_QZ46xXpQ" target="_sSWH8NdtEfGje_QZ46xXpQ">
-    <children xmi:type="notation:DecorationNode" xmi:id="_uMT6Q9dtEfGje_QZ46xXpQ" type="6001">
-      <layoutConstraint xmi:type="notation:Location" xmi:id="_uMT6RNdtEfGje_QZ46xXpQ" y="40"/>
-    </children>
-    <children xmi:type="notation:DecorationNode" xmi:id="_uMT6RddtEfGje_QZ46xXpQ" type="6002">
-      <layoutConstraint xmi:type="notation:Location" xmi:id="_uMUhUNdtEfGje_QZ46xXpQ" y="60"/>
-    </children>
-    <styles xmi:type="notation:FontStyle" xmi:id="_uMT6QddtEfGje_QZ46xXpQ" fontName="Ubuntu"/>
-    <element xmi:type="henshin:Edge" href="argument_graph.henshin#_uMTTMNdtEfGje_QZ46xXpQ"/>
-    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_uMT6QtdtEfGje_QZ46xXpQ" points="[-48, 9, 44, -9]$[-67, 12, 25, -6]"/>
-    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uMVIYNdtEfGje_QZ46xXpQ" id="(0.8529411764705882,0.19047619047619047)"/>
-  </edges>
   <edges xmi:type="notation:Connector" xmi:id="_ubRjUNdtEfGje_QZ46xXpQ" type="4001" source="_1bUwkNdrEfGje_QZ46xXpQ" target="_8o8N0NdrEfGje_QZ46xXpQ">
     <children xmi:type="notation:DecorationNode" xmi:id="_ubRjU9dtEfGje_QZ46xXpQ" type="6001">
       <layoutConstraint xmi:type="notation:Location" xmi:id="_ubRjVNdtEfGje_QZ46xXpQ" y="40"/>
@@ -1208,5 +1150,30 @@
     <styles xmi:type="notation:FontStyle" xmi:id="_uy7OUddtEfGje_QZ46xXpQ" fontName="Ubuntu"/>
     <element xmi:type="henshin:Edge" href="argument_graph.henshin#_uy6AMNdtEfGje_QZ46xXpQ"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_uy7OUtdtEfGje_QZ46xXpQ" points="[-48, 6, 292, -6]$[-314, 6, 26, -6]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_8JB8AOJeEfGt5ceupa4thQ" type="4001" source="_5AHF8NdrEfGje_QZ46xXpQ" target="_61epcOJeEfGt5ceupa4thQ">
+    <children xmi:type="notation:DecorationNode" xmi:id="_8JDxMOJeEfGt5ceupa4thQ" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_8JDxMeJeEfGt5ceupa4thQ" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_8JEYQOJeEfGt5ceupa4thQ" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_8JEYQeJeEfGt5ceupa4thQ" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_8JB8AeJeEfGt5ceupa4thQ" fontName="Ubuntu"/>
+    <element xmi:type="henshin:Edge" href="argument_graph.henshin#_8I6nQOJeEfGt5ceupa4thQ"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_8JB8AuJeEfGt5ceupa4thQ" points="[-34, -8, -216, -57]$[182, 49, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_8JMUEOJeEfGt5ceupa4thQ" id="(0.6538461538461539,0.8571428571428571)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_8JMUEeJeEfGt5ceupa4thQ" id="(0.0,0.0)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_8ingsOJeEfGt5ceupa4thQ" type="4001" source="_1bUwkNdrEfGje_QZ46xXpQ" target="_61epcOJeEfGt5ceupa4thQ">
+    <children xmi:type="notation:DecorationNode" xmi:id="_8ings-JeEfGt5ceupa4thQ" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_8ingtOJeEfGt5ceupa4thQ" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_8ingteJeEfGt5ceupa4thQ" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_8ingtuJeEfGt5ceupa4thQ" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_8ingseJeEfGt5ceupa4thQ" fontName="Ubuntu"/>
+    <element xmi:type="henshin:Edge" href="argument_graph.henshin#_8ilEcOJeEfGt5ceupa4thQ"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_8ingsuJeEfGt5ceupa4thQ" points="[-15, 21, 42, -64]$[-34, 77, 23, -8]"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_8ip88OJeEfGt5ceupa4thQ" id="(0.8017241379310345,0.21428571428571427)"/>
   </edges>
 </notation:Diagram>

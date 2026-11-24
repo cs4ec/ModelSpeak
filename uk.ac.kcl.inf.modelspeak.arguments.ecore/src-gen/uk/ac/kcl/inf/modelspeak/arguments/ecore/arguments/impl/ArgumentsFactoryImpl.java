@@ -80,6 +80,8 @@ public class ArgumentsFactoryImpl extends EFactoryImpl implements ArgumentsFacto
 			return createModelInputDataValid();
 		case ArgumentsPackage.MODEL_ASSUMPTION:
 			return createModelAssumption();
+		case ArgumentsPackage.ASSUMPTION_WARRANT:
+			return createAssumptionWarrant();
 		default:
 			throw new IllegalArgumentException("The class '" + eClass.getName() + "' is not a valid classifier");
 		}
@@ -215,6 +217,17 @@ public class ArgumentsFactoryImpl extends EFactoryImpl implements ArgumentsFacto
 	public ModelAssumption createModelAssumption() {
 		ModelAssumptionImpl modelAssumption = new ModelAssumptionImpl();
 		return modelAssumption;
+	}
+
+	/**
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
+	public AssumptionWarrant createAssumptionWarrant() {
+		AssumptionWarrantImpl assumptionWarrant = new AssumptionWarrantImpl();
+		return assumptionWarrant;
 	}
 
 	/**

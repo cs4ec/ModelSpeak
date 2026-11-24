@@ -58,3 +58,28 @@ The paper proposes a vision of documenting (and supporting the conduct of) simul
    ]
    ```
    To help match the numerical IDs of arguments to the original argument graph, you can open the corresponding `.abstract_arguments` model. Again, go via the `.aird` file to open the corresponding diagram rather than the tree view of the model. In the diagram, you can hover over the numbers to see information about the original element in the argument graph. Equally, the argument graph diagram contains small rectangles that indicate the argument numbers corresponding to elements of the argument graph. It's then possible to see that the first result doesn't include the argument number `5`, which is the overall conclusion of the simulation study.
+
+## Json
+ArgumentGraphGenerator.xtend
+
+ArgumentGraphJson
+   renders ArgumentElements, ArgumentRelations 
+
+
+CaseStudyJson
+   renders all moves of current game
+
+MoveCatalogJson
+   renders all available Moves
+
+## Adding Moves
+1. Adding ParserRules for Move in `AgentLang.xtext`
+
+###### ArgumentGraph
+2. Adding functions in `ArgumentGraphGenerator.xtend` to execute henshin rules with information from parser
+3. Adding HenshinRule in `argument_graph.henshin`
+   - If new Argument is used, add in `arguments.ecore` -> register EPackages
+   - add Style in `arguments.odesing`
+###### AbstractArgumentGraph
+4. Add new TransformationRule in `ArgumentFrameworkGenerator.xtend`
+

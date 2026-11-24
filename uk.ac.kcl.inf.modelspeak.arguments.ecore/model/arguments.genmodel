@@ -5,7 +5,7 @@
     creationIcons="false" editDirectory="/uk.ac.kcl.inf.modelspeak.arguments.ecore.edit/src-gen"
     editorDirectory="/uk.ac.kcl.inf.modelspeak.arguments.ecore.editor/src-gen" modelPluginID="uk.ac.kcl.inf.modelspeak.arguments.ecore"
     modelName="Arguments" rootExtendsClass="org.eclipse.emf.ecore.impl.MinimalEObjectImpl$Container"
-    codeFormatting="true" importerID="org.eclipse.emf.importer.ecore" complianceLevel="22.0"
+    codeFormatting="true" importerID="org.eclipse.emf.importer.ecore" complianceLevel="17.0"
     copyrightFields="false" operationReflection="true" importOrganizing="true">
   <foreignModel>arguments.ecore</foreignModel>
   <testsDirectory xsi:nil="true"/>
@@ -61,5 +61,6 @@
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute arguments.ecore#//ModelAssumption/assumption"/>
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute arguments.ecore#//ModelAssumption/assumptionText"/>
     </genClasses>
+    <genClasses ecoreClass="arguments.ecore#//AssumptionWarrant"/>
   </genPackages>
 </genmodel:GenModel>

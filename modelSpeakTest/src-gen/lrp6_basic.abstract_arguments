@@ -54,28 +54,28 @@
   <arguments xsi:type="abstract_arguments:VirtualAbstractArgument" id="23"/>
   <arguments xsi:type="abstract_arguments:VirtualAbstractArgument" id="24"/>
   <arguments xsi:type="abstract_arguments:DerivedAbstractArgument" id="25" label="Sim Mechanism Warrant: &quot;LRP6 receptor internalisation&quot;">
-    <argumentelement xsi:type="arguments:SimulationMechanismWarrant" href="lrp6_basic.arguments#//@argumentElements.0"/>
+    <argumentelement xsi:type="arguments:SimulationMechanismWarrant" href="lrp6_basic2.arguments#//@argumentElements.0"/>
   </arguments>
   <arguments xsi:type="abstract_arguments:DerivedAbstractArgument" id="26" label="Standard Simulation Warrant">
-    <argumentelement xsi:type="arguments:StandardSimulationWarrant" href="lrp6_basic.arguments#//@argumentElements.1"/>
+    <argumentelement xsi:type="arguments:StandardSimulationWarrant" href="lrp6_basic2.arguments#//@argumentElements.1"/>
   </arguments>
   <arguments xsi:type="abstract_arguments:DerivedAbstractArgument" id="27" label="[[Yamamoto et al. (2006)]]">
-    <argumentelement xsi:type="arguments:LiteratureEvidenceForDataAndEffect" href="lrp6_basic.arguments#//@argumentElements.2"/>
+    <argumentelement xsi:type="arguments:LiteratureEvidenceForDataAndEffect" href="lrp6_basic2.arguments#//@argumentElements.2"/>
   </arguments>
   <arguments xsi:type="abstract_arguments:DerivedAbstractArgument" id="28" label="[[Khan et al. (2007)]]">
-    <argumentelement xsi:type="arguments:LiteratureEvidenceForDataAndEffect" href="lrp6_basic.arguments#//@argumentElements.3"/>
+    <argumentelement xsi:type="arguments:LiteratureEvidenceForDataAndEffect" href="lrp6_basic2.arguments#//@argumentElements.3"/>
   </arguments>
   <arguments xsi:type="abstract_arguments:DerivedAbstractArgument" id="29" label="[[Liu et al. (2014)]]">
-    <argumentelement xsi:type="arguments:LiteratureEvidenceForDataAndEffect" href="lrp6_basic.arguments#//@argumentElements.4"/>
+    <argumentelement xsi:type="arguments:LiteratureEvidenceForDataAndEffect" href="lrp6_basic2.arguments#//@argumentElements.4"/>
   </arguments>
   <arguments xsi:type="abstract_arguments:DerivedAbstractArgument" id="30" label="Effect explained (Basic internalization mechanism of WNT/LRP6)">
-    <argumentelement xsi:type="arguments:MechanismExplainsEffect" href="lrp6_basic.arguments#//@argumentElements.5"/>
+    <argumentelement xsi:type="arguments:MechanismExplainsEffect" href="lrp6_basic2.arguments#//@argumentElements.5"/>
   </arguments>
   <arguments xsi:type="abstract_arguments:DerivedAbstractArgument" id="31" label="Model &lt;m1>(Basic internalization mechanism of WNT/LRP6)">
-    <argumentelement xsi:type="arguments:ModelMatchesDataOverTime" href="lrp6_basic.arguments#//@argumentElements.6"/>
+    <argumentelement xsi:type="arguments:ModelMatchesDataOverTime" href="lrp6_basic2.arguments#//@argumentElements.6"/>
   </arguments>
   <arguments xsi:type="abstract_arguments:DerivedAbstractArgument" id="32" label="Experiment s1">
-    <argumentelement xsi:type="arguments:ExperimentResults" href="lrp6_basic.arguments#//@argumentElements.7"/>
+    <argumentelement xsi:type="arguments:ExperimentResults" href="lrp6_basic2.arguments#//@argumentElements.7"/>
   </arguments>
   <arguments xsi:type="abstract_arguments:VirtualAbstractArgument" id="33"/>
   <arguments xsi:type="abstract_arguments:VirtualAbstractArgument" id="34"/>
@@ -85,6 +85,38 @@
   <arguments xsi:type="abstract_arguments:VirtualAbstractArgument" id="38"/>
   <arguments xsi:type="abstract_arguments:VirtualAbstractArgument" id="39"/>
   <arguments xsi:type="abstract_arguments:VirtualAbstractArgument" id="40"/>
+  <arguments xsi:type="abstract_arguments:DerivedAbstractArgument" id="41" label="Sim Mechanism Warrant: &quot;LRP6 receptor internalisation&quot;">
+    <argumentelement xsi:type="arguments:SimulationMechanismWarrant" href="lrp6_basic.arguments#//@argumentElements.0"/>
+  </arguments>
+  <arguments xsi:type="abstract_arguments:DerivedAbstractArgument" id="42" label="Standard Simulation Warrant">
+    <argumentelement xsi:type="arguments:StandardSimulationWarrant" href="lrp6_basic.arguments#//@argumentElements.1"/>
+  </arguments>
+  <arguments xsi:type="abstract_arguments:DerivedAbstractArgument" id="43" label="[[Yamamoto et al. (2006)]]">
+    <argumentelement xsi:type="arguments:LiteratureEvidenceForDataAndEffect" href="lrp6_basic.arguments#//@argumentElements.2"/>
+  </arguments>
+  <arguments xsi:type="abstract_arguments:DerivedAbstractArgument" id="44" label="[[Khan et al. (2007)]]">
+    <argumentelement xsi:type="arguments:LiteratureEvidenceForDataAndEffect" href="lrp6_basic.arguments#//@argumentElements.3"/>
+  </arguments>
+  <arguments xsi:type="abstract_arguments:DerivedAbstractArgument" id="45" label="[[Liu et al. (2014)]]">
+    <argumentelement xsi:type="arguments:LiteratureEvidenceForDataAndEffect" href="lrp6_basic.arguments#//@argumentElements.4"/>
+  </arguments>
+  <arguments xsi:type="abstract_arguments:DerivedAbstractArgument" id="46" label="Effect explained (Basic internalization mechanism of WNT/LRP6)">
+    <argumentelement xsi:type="arguments:MechanismExplainsEffect" href="lrp6_basic.arguments#//@argumentElements.5"/>
+  </arguments>
+  <arguments xsi:type="abstract_arguments:DerivedAbstractArgument" id="47" label="Model &lt;m1>(Basic internalization mechanism of WNT/LRP6)">
+    <argumentelement xsi:type="arguments:ModelMatchesDataOverTime" href="lrp6_basic.arguments#//@argumentElements.6"/>
+  </arguments>
+  <arguments xsi:type="abstract_arguments:DerivedAbstractArgument" id="48" label="Experiment s1">
+    <argumentelement xsi:type="arguments:ExperimentResults" href="lrp6_basic.arguments#//@argumentElements.7"/>
+  </arguments>
+  <arguments xsi:type="abstract_arguments:VirtualAbstractArgument" id="49"/>
+  <arguments xsi:type="abstract_arguments:VirtualAbstractArgument" id="50"/>
+  <arguments xsi:type="abstract_arguments:VirtualAbstractArgument" id="51"/>
+  <arguments xsi:type="abstract_arguments:VirtualAbstractArgument" id="52"/>
+  <arguments xsi:type="abstract_arguments:VirtualAbstractArgument" id="53"/>
+  <arguments xsi:type="abstract_arguments:VirtualAbstractArgument" id="54"/>
+  <arguments xsi:type="abstract_arguments:VirtualAbstractArgument" id="55"/>
+  <arguments xsi:type="abstract_arguments:VirtualAbstractArgument" id="56"/>
   <attacks source="//@arguments.2" target="//@arguments.14"/>
   <attacks source="//@arguments.14" target="//@arguments.0" id="1"/>
   <attacks source="//@arguments.1" target="//@arguments.15" id="2"/>
@@ -127,5 +159,22 @@
   <attacks source="//@arguments.25" target="//@arguments.40" id="39"/>
   <attacks source="//@arguments.40" target="//@arguments.30" id="40"/>
   <attacks source="//@arguments.32" target="//@arguments.31" id="41"/>
+  <attacks source="//@arguments.43" target="//@arguments.49" id="42"/>
+  <attacks source="//@arguments.49" target="//@arguments.41" id="43"/>
+  <attacks source="//@arguments.42" target="//@arguments.50" id="44"/>
+  <attacks source="//@arguments.50" target="//@arguments.41" id="45"/>
+  <attacks source="//@arguments.44" target="//@arguments.51" id="46"/>
+  <attacks source="//@arguments.51" target="//@arguments.41" id="47"/>
+  <attacks source="//@arguments.42" target="//@arguments.52" id="48"/>
+  <attacks source="//@arguments.52" target="//@arguments.41" id="49"/>
+  <attacks source="//@arguments.45" target="//@arguments.53" id="50"/>
+  <attacks source="//@arguments.53" target="//@arguments.41" id="51"/>
+  <attacks source="//@arguments.42" target="//@arguments.54" id="52"/>
+  <attacks source="//@arguments.54" target="//@arguments.41" id="53"/>
+  <attacks source="//@arguments.47" target="//@arguments.55" id="54"/>
+  <attacks source="//@arguments.55" target="//@arguments.46" id="55"/>
+  <attacks source="//@arguments.41" target="//@arguments.56" id="56"/>
+  <attacks source="//@arguments.56" target="//@arguments.46" id="57"/>
+  <attacks source="//@arguments.48" target="//@arguments.47" id="58"/>
   <argumentgraph href="lrp6_basic.arguments#/"/>
 </abstract_arguments:AbstractArgumentFramework>

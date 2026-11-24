@@ -1,12 +1,12 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
-Bundle-Name: uk.ac.kcl.inf.modelspeak.arguments.ecore
+Bundle-Name: %pluginName
 Bundle-SymbolicName: uk.ac.kcl.inf.modelspeak.arguments.ecore;singleton:=true
 Automatic-Module-Name: uk.ac.kcl.inf.modelspeak.arguments.ecore
 Bundle-ActivationPolicy: lazy
 Bundle-Version: 1.0.0.qualifier
 Bundle-ClassPath: .
-Bundle-Vendor: providerName
+Bundle-Vendor: %providerName
 Bundle-Localization: plugin
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Export-Package: uk.ac.kcl.inf.modelspeak.arguments.ecore.arguments,

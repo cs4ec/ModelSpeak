@@ -14,6 +14,7 @@ import uk.ac.kcl.inf.modelspeak.arguments.ecore.arguments.ArgumentElementRelatio
 import uk.ac.kcl.inf.modelspeak.arguments.ecore.arguments.ArgumentGraph;
 import uk.ac.kcl.inf.modelspeak.arguments.ecore.arguments.ArgumentsFactory;
 import uk.ac.kcl.inf.modelspeak.arguments.ecore.arguments.ArgumentsPackage;
+import uk.ac.kcl.inf.modelspeak.arguments.ecore.arguments.AssumptionWarrant;
 import uk.ac.kcl.inf.modelspeak.arguments.ecore.arguments.Attack;
 import uk.ac.kcl.inf.modelspeak.arguments.ecore.arguments.ExperimentResults;
 import uk.ac.kcl.inf.modelspeak.arguments.ecore.arguments.LiteratureEvidence;
@@ -138,6 +139,13 @@ public class ArgumentsPackageImpl extends EPackageImpl implements ArgumentsPacka
 	 * @generated
 	 */
 	private EClass modelAssumptionEClass = null;
+
+	/**
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	private EClass assumptionWarrantEClass = null;
 
 	/**
 	 * Creates an instance of the model <b>Package</b>, registered with
@@ -589,6 +597,16 @@ public class ArgumentsPackageImpl extends EPackageImpl implements ArgumentsPacka
 	 * @generated
 	 */
 	@Override
+	public EClass getAssumptionWarrant() {
+		return assumptionWarrantEClass;
+	}
+
+	/**
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
 	public ArgumentsFactory getArgumentsFactory() {
 		return (ArgumentsFactory) getEFactoryInstance();
 	}
@@ -667,6 +685,8 @@ public class ArgumentsPackageImpl extends EPackageImpl implements ArgumentsPacka
 		modelAssumptionEClass = createEClass(MODEL_ASSUMPTION);
 		createEAttribute(modelAssumptionEClass, MODEL_ASSUMPTION__ASSUMPTION);
 		createEAttribute(modelAssumptionEClass, MODEL_ASSUMPTION__ASSUMPTION_TEXT);
+
+		assumptionWarrantEClass = createEClass(ASSUMPTION_WARRANT);
 	}
 
 	/**
@@ -710,6 +730,7 @@ public class ArgumentsPackageImpl extends EPackageImpl implements ArgumentsPacka
 		modelIsValidClaimEClass.getESuperTypes().add(this.getArgumentElement());
 		modelInputDataValidEClass.getESuperTypes().add(this.getModelIsValidClaim());
 		modelAssumptionEClass.getESuperTypes().add(this.getArgumentElement());
+		assumptionWarrantEClass.getESuperTypes().add(this.getArgumentElement());
 
 		// Initialize classes, features, and operations; add parameters
 		initEClass(argumentElementEClass, ArgumentElement.class, "ArgumentElement", IS_ABSTRACT, !IS_INTERFACE,
@@ -822,6 +843,9 @@ public class ArgumentsPackageImpl extends EPackageImpl implements ArgumentsPacka
 		initEAttribute(getModelAssumption_AssumptionText(), ecorePackage.getEString(), "assumptionText", null, 0, 1,
 				ModelAssumption.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_UNSETTABLE, !IS_ID, IS_UNIQUE,
 				!IS_DERIVED, IS_ORDERED);
+
+		initEClass(assumptionWarrantEClass, AssumptionWarrant.class, "AssumptionWarrant", !IS_ABSTRACT, !IS_INTERFACE,
+				IS_GENERATED_INSTANCE_CLASS);
 
 		// Create resource
 		createResource(eNS_URI);
